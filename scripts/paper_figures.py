@@ -54,7 +54,7 @@ def save(fig, name):
         if len(axes) == 1:  # single-panel figure: its title is the headline
             axes[0].set_title("")
     for ext in (("pdf",) if SLIDES else ("png", "pdf")):
-        fig.savefig(OUT / f"{name}.{ext}")
+        fig.savefig(OUT / f"{name}.{ext}", metadata={"CreationDate": None} if ext == "pdf" else None)  # deterministic files
     plt.close(fig)
     MADE.append(name)
 
@@ -784,6 +784,8 @@ def main():
         if want and not any(w in f.__name__ for w in want):
             continue
         try:
+            global RNG
+            RNG = np.random.default_rng(20261205)  # per-figure seed: each figure is reproducible on its own
             f()
         except Exception as e:  # keep going; report at the end
             SKIPPED.append(f"{f.__name__}: {type(e).__name__}: {e}")
