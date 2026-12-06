@@ -1,6 +1,6 @@
 # CausalTrace phase 2: source-influence explainer and step-level DPO
 
-Status: **complete** (2026-12-04 → 2026-12-05 21:35 UTC). Authors: Ravindra Telidevara, Janmay Panchal (runs executed with Claude Code as the coding agent).
+Status: **complete** (2026-12-04 → 2026-12-05 21:35 UTC). Authors: Ravindra Telidevara, Janmay Panchal.
 Results are filled in [`PHASE2_RESULTS.md`](PHASE2_RESULTS.md) as they arrive; the run log is in
 [`PHASE2_RUNBOOK.md`](PHASE2_RUNBOOK.md).
 
