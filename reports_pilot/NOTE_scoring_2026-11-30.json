@@ -1,0 +1,4 @@
+{
+ "pilot_report__2026-11-30T211457": "SUPERSEDED: written after the labels step crashed (srun launched 2 tasks); it reports the old pairs_v1_nojudge labels. Use pilot_report__2026-11-30T214348.",
+ "judge": "gemini-3.8-flash via Vertex AI (<gcp-project>, global); 542/542 rubric ok, 542/542 claims ok, 0 transient errors"
+}

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "CausalTrace: Measuring and Predicting the Causal Influence of Retrieved Sources in Deep-Research Agents"
+authors:
+  - family-names: Telidevara
+    given-names: Ravindra
+    affiliation: Carnegie Mellon University
+  - family-names: Panchal
+    given-names: Janmay
+    affiliation: Carnegie Mellon University
+date-released: 2026-12-06
+url: "https://surya-ravindra06.github.io/causaltrace/"
+repository-code: "https://github.com/surya-ravindra06/causaltrace-code"
+license: MIT
+keywords:
+  - deep research agents
+  - retrieval-augmented generation
+  - causal influence
+  - attribution
+  - citation
+  - DPO

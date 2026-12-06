@@ -1,0 +1,34 @@
+{
+ "file": "data/labels/sites__pilot__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_nojudge__2026-11-30T072256.parquet",
+ "n_sites": 55,
+ "n_sites_valid_runs": 55,
+ "T4": {
+  "delete_mean": 0.0236,
+  "sham_mean": -0.003,
+  "delete_pct_p<0.05": 0.036,
+  "sham_pct_p<0.05": 0.109,
+  "noise_floor_mean": 0.1426,
+  "cross_mean": 0.1663
+ },
+ "T5": {
+  "delete_mean": 0.0277,
+  "sham_mean": -0.0042,
+  "delete_pct_p<0.05": 0.0,
+  "sham_pct_p<0.05": 0.0,
+  "noise_floor_mean": 0.6275,
+  "cross_mean": 0.6551
+ },
+ "T7": {
+  "delete_mean": 0.0864,
+  "sham_mean": -0.0091,
+  "delete_pct_p<0.05": 0.018,
+  "sham_pct_p<0.05": 0.0
+ },
+ "cited_sites": 37,
+ "T7_cited_delete_mean": 0.101,
+ "by_reason_T5_delete_mean": {
+  "cited": 0.0504,
+  "random": 0.03,
+  "uncited": -0.0098
+ }
+}

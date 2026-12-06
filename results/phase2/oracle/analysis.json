@@ -1,0 +1,453 @@
+{
+ "subset": "clean_states",
+ "n_states_before_subset": 200,
+ "n_items": 707,
+ "n_runs_ok": 1385,
+ "n_runs_rubric": 1385,
+ "n_states": 200,
+ "results": {
+  "rubric": {
+   "n_states": 184,
+   "V_pred_T2 spearman": {
+    "est": 0.0172,
+    "lo": -0.0749,
+    "hi": 0.1073,
+    "n": 184
+   },
+   "V_pred_T2 top_minus_bottom": {
+    "est": -0.001,
+    "lo": -0.0118,
+    "hi": 0.0098,
+    "n": 184
+   },
+   "V_similarity spearman": {
+    "est": 0.0403,
+    "lo": -0.055,
+    "hi": 0.1306,
+    "n": 184
+   },
+   "V_similarity top_minus_bottom": {
+    "est": 0.0083,
+    "lo": -0.002,
+    "hi": 0.0193,
+    "n": 184
+   },
+   "V_pred_T1 spearman": {
+    "est": 0.0411,
+    "lo": -0.0537,
+    "hi": 0.1335,
+    "n": 184
+   },
+   "V_pred_T1 top_minus_bottom": {
+    "est": 0.0023,
+    "lo": -0.0092,
+    "hi": 0.0134,
+    "n": 184
+   },
+   "V_features spearman": {
+    "est": 0.0433,
+    "lo": -0.0544,
+    "hi": 0.1346,
+    "n": 184
+   },
+   "V_features top_minus_bottom": {
+    "est": 0.0062,
+    "lo": -0.0048,
+    "hi": 0.0177,
+    "n": 184
+   },
+   "V_random spearman": {
+    "est": -0.0126,
+    "lo": -0.1017,
+    "hi": 0.0835,
+    "n": 184
+   },
+   "V_random top_minus_bottom": {
+    "est": -0.0026,
+    "lo": -0.0132,
+    "hi": 0.0082,
+    "n": 184
+   },
+   "cite spearman": {
+    "est": 0.0336,
+    "lo": -0.0652,
+    "hi": 0.1283,
+    "n": 162
+   },
+   "cite top_minus_bottom": {
+    "est": 0.0076,
+    "lo": -0.004,
+    "hi": 0.0196,
+    "n": 162
+   },
+   "words spearman": {
+    "est": 0.1662,
+    "lo": 0.067,
+    "hi": 0.2565,
+    "n": 184
+   },
+   "words top_minus_bottom": {
+    "est": 0.0163,
+    "lo": 0.0053,
+    "hi": 0.0272,
+    "n": 184
+   },
+   "calls spearman": {
+    "est": 0.0816,
+    "lo": -0.0514,
+    "hi": 0.222,
+    "n": 78
+   },
+   "calls top_minus_bottom": {
+    "est": -0.0008,
+    "lo": -0.0172,
+    "hi": 0.0176,
+    "n": 78
+   },
+   "V_pred_T2 - V_similarity spearman": {
+    "est": -0.0231,
+    "lo": -0.1486,
+    "hi": 0.1031,
+    "n": 184
+   },
+   "V_features - V_similarity spearman": {
+    "est": 0.003,
+    "lo": -0.094,
+    "hi": 0.0996,
+    "n": 184
+   },
+   "V_pred_T1 - V_similarity spearman": {
+    "est": 0.0009,
+    "lo": -0.1294,
+    "hi": 0.1229,
+    "n": 184
+   }
+  },
+  "cite": {
+   "n_states": 171,
+   "V_pred_T2 spearman": {
+    "est": 0.2375,
+    "lo": 0.1439,
+    "hi": 0.3286,
+    "n": 171
+   },
+   "V_pred_T2 top_minus_bottom": {
+    "est": 0.1249,
+    "lo": 0.0787,
+    "hi": 0.1693,
+    "n": 171
+   },
+   "V_similarity spearman": {
+    "est": 0.0382,
+    "lo": -0.059,
+    "hi": 0.1387,
+    "n": 171
+   },
+   "V_similarity top_minus_bottom": {
+    "est": 0.0199,
+    "lo": -0.0281,
+    "hi": 0.0665,
+    "n": 171
+   },
+   "V_pred_T1 spearman": {
+    "est": 0.0529,
+    "lo": -0.0373,
+    "hi": 0.1446,
+    "n": 171
+   },
+   "V_pred_T1 top_minus_bottom": {
+    "est": 0.0384,
+    "lo": -0.0033,
+    "hi": 0.0795,
+    "n": 171
+   },
+   "V_features spearman": {
+    "est": 0.3335,
+    "lo": 0.239,
+    "hi": 0.4237,
+    "n": 171
+   },
+   "V_features top_minus_bottom": {
+    "est": 0.1538,
+    "lo": 0.1101,
+    "hi": 0.1949,
+    "n": 171
+   },
+   "V_random spearman": {
+    "est": -0.0194,
+    "lo": -0.1131,
+    "hi": 0.0723,
+    "n": 171
+   },
+   "V_random top_minus_bottom": {
+    "est": -0.0129,
+    "lo": -0.0505,
+    "hi": 0.0263,
+    "n": 171
+   },
+   "V_pred_T2 - V_similarity spearman": {
+    "est": 0.1993,
+    "lo": 0.0752,
+    "hi": 0.32,
+    "n": 171
+   },
+   "V_features - V_similarity spearman": {
+    "est": 0.2953,
+    "lo": 0.1922,
+    "hi": 0.3973,
+    "n": 171
+   },
+   "V_pred_T1 - V_similarity spearman": {
+    "est": 0.0147,
+    "lo": -0.1042,
+    "hi": 0.1322,
+    "n": 171
+   }
+  },
+  "any_cite": {
+   "n_states": 20,
+   "V_pred_T2 spearman": {
+    "est": 0.5224,
+    "lo": 0.2653,
+    "hi": 0.7283,
+    "n": 20
+   },
+   "V_pred_T2 top_minus_bottom": {
+    "est": 0.475,
+    "lo": 0.275,
+    "hi": 0.675,
+    "n": 20
+   },
+   "V_similarity spearman": {
+    "est": 0.1695,
+    "lo": -0.1127,
+    "hi": 0.45,
+    "n": 20
+   },
+   "V_similarity top_minus_bottom": {
+    "est": 0.15,
+    "lo": -0.125,
+    "hi": 0.425,
+    "n": 20
+   },
+   "V_pred_T1 spearman": {
+    "est": 0.262,
+    "lo": 0.0022,
+    "hi": 0.508,
+    "n": 20
+   },
+   "V_pred_T1 top_minus_bottom": {
+    "est": 0.25,
+    "lo": 0.0244,
+    "hi": 0.475,
+    "n": 20
+   },
+   "V_features spearman": {
+    "est": 0.5297,
+    "lo": 0.3131,
+    "hi": 0.7117,
+    "n": 20
+   },
+   "V_features top_minus_bottom": {
+    "est": 0.4,
+    "lo": 0.175,
+    "hi": 0.6,
+    "n": 20
+   },
+   "V_random spearman": {
+    "est": 0.0458,
+    "lo": -0.1986,
+    "hi": 0.2817,
+    "n": 20
+   },
+   "V_random top_minus_bottom": {
+    "est": 0.025,
+    "lo": -0.175,
+    "hi": 0.2006,
+    "n": 20
+   },
+   "V_pred_T2 - V_similarity spearman": {
+    "est": 0.353,
+    "lo": 0.0252,
+    "hi": 0.6896,
+    "n": 20
+   },
+   "V_features - V_similarity spearman": {
+    "est": 0.3602,
+    "lo": 0.0252,
+    "hi": 0.6506,
+    "n": 20
+   },
+   "V_pred_T1 - V_similarity spearman": {
+    "est": 0.0925,
+    "lo": -0.2749,
+    "hi": 0.4581,
+    "n": 20
+   }
+  },
+  "words": {
+   "n_states": 195,
+   "V_pred_T2 spearman": {
+    "est": -0.0318,
+    "lo": -0.1221,
+    "hi": 0.0595,
+    "n": 195
+   },
+   "V_pred_T2 top_minus_bottom": {
+    "est": -44.1897,
+    "lo": -94.9057,
+    "hi": 2.8357,
+    "n": 195
+   },
+   "V_similarity spearman": {
+    "est": -0.0538,
+    "lo": -0.1461,
+    "hi": 0.0383,
+    "n": 195
+   },
+   "V_similarity top_minus_bottom": {
+    "est": -32.9846,
+    "lo": -87.675,
+    "hi": 23.1933,
+    "n": 195
+   },
+   "V_pred_T1 spearman": {
+    "est": -0.0427,
+    "lo": -0.1386,
+    "hi": 0.0523,
+    "n": 195
+   },
+   "V_pred_T1 top_minus_bottom": {
+    "est": -42.7205,
+    "lo": -95.7592,
+    "hi": 7.3477,
+    "n": 195
+   },
+   "V_features spearman": {
+    "est": 0.0606,
+    "lo": -0.037,
+    "hi": 0.1504,
+    "n": 195
+   },
+   "V_features top_minus_bottom": {
+    "est": 28.5513,
+    "lo": -23.1469,
+    "hi": 81.8612,
+    "n": 195
+   },
+   "V_random spearman": {
+    "est": -0.0651,
+    "lo": -0.1569,
+    "hi": 0.0221,
+    "n": 195
+   },
+   "V_random top_minus_bottom": {
+    "est": -41.8615,
+    "lo": -96.6924,
+    "hi": 11.5499,
+    "n": 195
+   },
+   "V_pred_T2 - V_similarity spearman": {
+    "est": 0.022,
+    "lo": -0.11,
+    "hi": 0.1503,
+    "n": 195
+   },
+   "V_features - V_similarity spearman": {
+    "est": 0.1144,
+    "lo": 0.012,
+    "hi": 0.2146,
+    "n": 195
+   },
+   "V_pred_T1 - V_similarity spearman": {
+    "est": 0.011,
+    "lo": -0.1152,
+    "hi": 0.1361,
+    "n": 195
+   }
+  },
+  "calls": {
+   "n_states": 82,
+   "V_pred_T2 spearman": {
+    "est": -0.1194,
+    "lo": -0.2503,
+    "hi": 0.0147,
+    "n": 82
+   },
+   "V_pred_T2 top_minus_bottom": {
+    "est": -0.0976,
+    "lo": -0.2073,
+    "hi": 0.0061,
+    "n": 82
+   },
+   "V_similarity spearman": {
+    "est": -0.0497,
+    "lo": -0.2002,
+    "hi": 0.0903,
+    "n": 82
+   },
+   "V_similarity top_minus_bottom": {
+    "est": 0.0122,
+    "lo": -0.1098,
+    "hi": 0.1343,
+    "n": 82
+   },
+   "V_pred_T1 spearman": {
+    "est": -0.0098,
+    "lo": -0.1374,
+    "hi": 0.1161,
+    "n": 82
+   },
+   "V_pred_T1 top_minus_bottom": {
+    "est": -0.0061,
+    "lo": -0.1159,
+    "hi": 0.0976,
+    "n": 82
+   },
+   "V_features spearman": {
+    "est": -0.1463,
+    "lo": -0.288,
+    "hi": -0.0016,
+    "n": 82
+   },
+   "V_features top_minus_bottom": {
+    "est": -0.0793,
+    "lo": -0.1951,
+    "hi": 0.0428,
+    "n": 82
+   },
+   "V_random spearman": {
+    "est": 0.0931,
+    "lo": -0.0447,
+    "hi": 0.2261,
+    "n": 82
+   },
+   "V_random top_minus_bottom": {
+    "est": 0.0732,
+    "lo": -0.0306,
+    "hi": 0.1768,
+    "n": 82
+   },
+   "V_pred_T2 - V_similarity spearman": {
+    "est": -0.0697,
+    "lo": -0.2528,
+    "hi": 0.1158,
+    "n": 82
+   },
+   "V_features - V_similarity spearman": {
+    "est": -0.0966,
+    "lo": -0.2618,
+    "hi": 0.0489,
+    "n": 82
+   },
+   "V_pred_T1 - V_similarity spearman": {
+    "est": 0.04,
+    "lo": -0.17,
+    "hi": 0.2406,
+    "n": 82
+   }
+  }
+ },
+ "rubric_split_half_within_state_r": 0.2413,
+ "rubric_split_half_n_items": 688
+}

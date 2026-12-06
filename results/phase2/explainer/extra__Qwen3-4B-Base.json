@@ -1,0 +1,195 @@
+{
+ "incremental": {
+  "influential AUROC features": {
+   "est": 0.6576,
+   "lo": 0.626,
+   "hi": 0.6899,
+   "n": 2079,
+   "n_q": 297
+  },
+  "influential AUROC features+explainer": {
+   "est": 0.6732,
+   "lo": 0.6399,
+   "hi": 0.7055,
+   "n": 2079,
+   "n_q": 297
+  },
+  "influential AUROC explainer alone": {
+   "est": 0.6757,
+   "lo": 0.6426,
+   "hi": 0.7071,
+   "n": 2079,
+   "n_q": 297
+  },
+  "influential AUROC (features+explainer) - features": {
+   "est": 0.0156,
+   "lo": -0.0036,
+   "hi": 0.0347,
+   "n": 2079,
+   "n_q": 297
+  },
+  "influential AUROC explainer - features": {
+   "est": 0.0181,
+   "lo": -0.0052,
+   "hi": 0.0416,
+   "n": 2079,
+   "n_q": 297
+  },
+  "T2 Spearman features": {
+   "est": 0.2212,
+   "lo": 0.1713,
+   "hi": 0.2735,
+   "n": 2079,
+   "n_q": 297
+  },
+  "T2 Spearman features+explainer": {
+   "est": 0.2334,
+   "lo": 0.1821,
+   "hi": 0.2828,
+   "n": 2079,
+   "n_q": 297
+  },
+  "T2 Spearman (features+explainer) - features": {
+   "est": 0.0121,
+   "lo": -0.0128,
+   "hi": 0.0379,
+   "n": 2079,
+   "n_q": 297
+  }
+ },
+ "partial": {
+  "Spearman(pred_T2, T2 | features), rank residuals": {
+   "est": 0.1161,
+   "lo": 0.0644,
+   "hi": 0.1679,
+   "n": 2079,
+   "n_q": 297
+  }
+ },
+ "strata": {
+  "cited in base": {
+   "base rate": 0.214,
+   "explainer": {
+    "est": 0.6668,
+    "lo": 0.6337,
+    "hi": 0.699,
+    "n": 1455,
+    "n_q": 297
+   },
+   "similarity": {
+    "est": 0.5614,
+    "lo": 0.5251,
+    "hi": 0.5963,
+    "n": 1455,
+    "n_q": 297
+   },
+   "features_logreg": {
+    "est": 0.6359,
+    "lo": 0.6004,
+    "hi": 0.6705,
+    "n": 1455,
+    "n_q": 297
+   },
+   "explainer - similarity": {
+    "est": 0.1054,
+    "lo": 0.0589,
+    "hi": 0.151,
+    "n": 1455,
+    "n_q": 297
+   }
+  },
+  "not cited in base": {
+   "base rate": 0.082,
+   "explainer": {
+    "est": 0.4836,
+    "lo": 0.4041,
+    "hi": 0.5635,
+    "n": 624,
+    "n_q": 262
+   },
+   "similarity": {
+    "est": 0.4589,
+    "lo": 0.3785,
+    "hi": 0.5364,
+    "n": 624,
+    "n_q": 262
+   },
+   "features_logreg": {
+    "est": 0.5272,
+    "lo": 0.4502,
+    "hi": 0.6008,
+    "n": 624,
+    "n_q": 262
+   },
+   "explainer - similarity": {
+    "est": 0.0247,
+    "lo": -0.0847,
+    "hi": 0.1358,
+    "n": 624,
+    "n_q": 262
+   }
+  },
+  "tool google_search": {
+   "base rate": 0.068,
+   "explainer": {
+    "est": 0.5187,
+    "lo": 0.3851,
+    "hi": 0.6354,
+    "n": 308,
+    "n_q": 60
+   },
+   "similarity": {
+    "est": 0.5333,
+    "lo": 0.3955,
+    "hi": 0.6612,
+    "n": 308,
+    "n_q": 60
+   },
+   "features_logreg": {
+    "est": 0.4722,
+    "lo": 0.3577,
+    "hi": 0.6062,
+    "n": 308,
+    "n_q": 60
+   },
+   "explainer - similarity": {
+    "est": -0.0146,
+    "lo": -0.1621,
+    "hi": 0.1582,
+    "n": 308,
+    "n_q": 60
+   }
+  },
+  "tool snippet_search": {
+   "base rate": 0.193,
+   "explainer": {
+    "est": 0.663,
+    "lo": 0.6296,
+    "hi": 0.6979,
+    "n": 1771,
+    "n_q": 277
+   },
+   "similarity": {
+    "est": 0.5434,
+    "lo": 0.5091,
+    "hi": 0.5788,
+    "n": 1771,
+    "n_q": 277
+   },
+   "features_logreg": {
+    "est": 0.6353,
+    "lo": 0.6047,
+    "hi": 0.6678,
+    "n": 1771,
+    "n_q": 277
+   },
+   "explainer - similarity": {
+    "est": 0.1196,
+    "lo": 0.0746,
+    "hi": 0.1635,
+    "n": 1771,
+    "n_q": 277
+   }
+  }
+ }
+}

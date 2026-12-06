@@ -1,0 +1,94 @@
+{
+ "gemini-batch": {
+  "usd": 12.776,
+  "n_runs": 2691,
+  "updated": "2026-12-05T12:28:17.781482+00:00"
+ },
+ "history": [
+  {
+   "t": "2026-12-04T16:36:01.963432+00:00",
+   "provider": "gemini-batch",
+   "systems": "dr_tulu_released",
+   "n": 776,
+   "usd": 3.6546,
+   "stats": {
+    "ok": 776
+   }
+  },
+  {
+   "t": "2026-12-05T08:27:08.611156+00:00",
+   "provider": "gemini-batch",
+   "systems": "dpo_pred_T2",
+   "n": 776,
+   "usd": 3.9409,
+   "stats": {
+    "ok": 776
+   }
+  },
+  {
+   "t": "2026-12-05T08:34:27.124547+00:00",
+   "provider": "gemini-batch",
+   "systems": "oracle",
+   "n": 416,
+   "usd": 1.8609,
+   "stats": {
+    "ok": 416
+   }
+  },
+  {
+   "t": "2026-12-05T12:23:28.650195+00:00",
+   "provider": "gemini-batch",
+   "systems": "oracle",
+   "n": 566,
+   "usd": 2.5608,
+   "stats": {
+    "ok": 566
+   }
+  },
+  {
+   "t": "2026-12-05T12:28:17.781489+00:00",
+   "provider": "gemini-batch",
+   "systems": "oracle",
+   "n": 157,
+   "usd": 0.7588,
+   "stats": {
+    "ok": 157
+   }
+  },
+  {
+   "t": "2026-12-05T12:35:04.665388+00:00",
+   "provider": "vertex",
+   "systems": "oracle",
+   "n": 246,
+   "usd": 2.1751,
+   "stats": {
+    "ok": 246
+   }
+  },
+  {
+   "t": "2026-12-05T20:33:36.766657+00:00",
+   "provider": "vertex",
+   "systems": "dpo_similarity",
+   "n": 776,
+   "usd": 7.1682,
+   "stats": {
+    "ok": 776
+   }
+  },
+  {
+   "t": "2026-12-05T21:29:24.157571+00:00",
+   "provider": "vertex",
+   "systems": "dpo_random",
+   "n": 776,
+   "usd": 7.4718,
+   "stats": {
+    "ok": 776
+   }
+  }
+ ],
+ "vertex": {
+  "usd": 16.8151,
+  "n_runs": 1798,
+  "updated": "2026-12-05T21:29:24.157564+00:00"
+ }
+}

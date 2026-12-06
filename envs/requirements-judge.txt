@@ -1,0 +1,7 @@
+# venv 'judge' = dr_agent + these packages (python -m venv --system-site-packages). Gemini judge only.
+# Kept separate because google-genai would change tenacity inside dr_agent.
+google-auth==2.63.1
+google-genai==2.33.0
+pyasn1==0.6.5
+pyasn1_modules==0.4.2
+tenacity==9.1.4

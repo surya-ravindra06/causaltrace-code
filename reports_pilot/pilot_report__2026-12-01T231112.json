@@ -1,0 +1,106 @@
+{
+ "created": "2026-12-01T23:10:18.846841+00:00",
+ "n_queries": 10,
+ "skipped_queries": {
+  "174539435410624002-s49": "base_tool_calls<3 (2)"
+ },
+ "final_status_by_arm": {
+  "base:ok": 10,
+  "delete:ok": 440,
+  "keep:ok": 184,
+  "sham:ok": 440
+ },
+ "attempts_total": 1088,
+ "cache_miss_rate_by_arm": {
+  "base": 1.0,
+  "sham": 0.9789272030651341,
+  "delete": 0.9663716814159292,
+  "keep": 0.9805825242718447
+ },
+ "cache_miss_rate_overall": 0.9743008314436886,
+ "blocking_check": {
+  "violations": [],
+  "n_block_events": 160,
+  "pass": true
+ },
+ "generation_wall_hours": 39.129162372500005,
+ "gpu_hours": 78.25832474500001,
+ "per_arm": {
+  "base": {
+   "n": 10,
+   "n_ok": 10,
+   "mean_wall_s": 218.4789962053299,
+   "mean_tokens_out": 5081.9,
+   "mean_tool_calls_after_prefix": 3.0,
+   "mean_answer_words": 1803.5,
+   "fallback_rate": 0.0
+  },
+  "sham": {
+   "n": 440,
+   "n_ok": 440,
+   "mean_wall_s": 332.1746818753806,
+   "mean_tokens_out": 4578.604545454546,
+   "mean_tool_calls_after_prefix": 1.1863636363636363,
+   "mean_answer_words": 1907.340909090909,
+   "fallback_rate": 0.0022727272727272726
+  },
+  "delete": {
+   "n": 440,
+   "n_ok": 440,
+   "mean_wall_s": 333.62295701774684,
+   "mean_tokens_out": 4577.109090909091,
+   "mean_tool_calls_after_prefix": 1.2840909090909092,
+   "mean_answer_words": 1908.8181818181818,
+   "fallback_rate": 0.0
+  },
+  "keep": {
+   "n": 184,
+   "n_ok": 184,
+   "mean_wall_s": 331.43990543355113,
+   "mean_tokens_out": 4553.08152173913,
+   "mean_tool_calls_after_prefix": 1.1195652173913044,
+   "mean_answer_words": 1901.8804347826087,
+   "fallback_rate": 0.0
+  }
+ },
+ "tool_cache_entries": {
+  "snippet_search": 1411,
+  "google_search": 36
+ },
+ "judge_usage": {
+  "rubric_calls": 1075,
+  "rubric_prompt_tokens": 4240917,
+  "rubric_completion_tokens": 23554,
+  "rubric_thoughts_tokens": 2038855,
+  "claims_calls": 1089,
+  "claims_prompt_tokens": 3181763,
+  "claims_completion_tokens": 1339111,
+  "claims_thoughts_tokens": 1096673
+ },
+ "labels_file": "$P/data/labels/sites__pilot__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k8__2026-12-01T230954.parquet",
+ "n_sites": 55,
+ "n_valid_sites": 55,
+ "pct_influential_delete": 0.2909090909090909,
+ "sham_calibration": {
+  "pct_significant": 0.10909090909090909,
+  "target": "<= 0.10",
+  "pass": false
+ },
+ "signal_check_cited": {
+  "n": 37,
+  "pct_influential": 0.32432432432432434,
+  "target": ">= 0.30"
+ },
+ "by_selection_reason": {
+  "cited": 0.23809523809523808,
+  "random": 0.4,
+  "uncited": 0.21428571428571427
+ },
+ "metric_means": {
+  "T1": 0.0019379058441558457,
+  "T2": 0.019041675956987057,
+  "T4": 0.016950813722010558,
+  "T5": 0.021181945264159053,
+  "T7": 0.07954545454545454
+ }
+}

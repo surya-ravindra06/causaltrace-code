@@ -1,0 +1,24 @@
+# secrets: never commit (API keys live in .env locally, $D/secrets on Babel)
+.env
+.env.*
+*.env
+secrets/
+*_adc.json
+application_default_credentials.json
+
+# python
+__pycache__/
+*.pyc
+
+# generated sync metadata
+GIT_INFO.json
+SYNC_TOKEN
+
+# intermediate label shards (merged into the final sites__all__...parquet; see results/phase1/labels/LATEST_all.json)
+results/phase1/labels/*shard*
+# raw judge debug dump and slurm console logs from the pilot day
+reports_pilot/judge_smoke__*.json
+reports_pilot/*.out
+# slide-only figure variants (regenerate with CT_SLIDES=1 python scripts/paper_figures.py)
+docs/figures/slides/
+.DS_Store

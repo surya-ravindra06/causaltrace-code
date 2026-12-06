@@ -1,0 +1,19 @@
+{
+ "file": "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__2026-12-03T080013.parquet",
+ "n_rows": 2079,
+ "created": "2026-12-03T08:00:13.445227+00:00",
+ "merged_from": [
+  "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard00of12__2026-12-03T073649.parquet",
+  "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard01of12__2026-12-03T074647.parquet",
+  "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard02of12__2026-12-03T072754.parquet",
+  "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard03of12__2026-12-03T075116.parquet",
+  "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard04of12__2026-12-03T073703.parquet",
+  "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard05of12__2026-12-03T074732.parquet",
+  "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard06of12__2026-12-03T073825.parquet",
+  "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard07of12__2026-12-03T074407.parquet",
+  "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard08of12__2026-12-03T075028.parquet",
+  "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard09of12__2026-12-03T074139.parquet",
+  "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard10of12__2026-12-03T074734.parquet",
+  "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard11of12__2026-12-03T073250.parquet"
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "query_id": "174539437530234909-s21",
+ "t": 1,
+ "tool_calls_match": false,
+ "same_tools_and_count": true,
+ "identical_tokens_before_divergence": 142,
+ "interpretation": "divergence at a near-tie token after 142 identical tokens: vLLM bf16 numerics differ between prefill (resume) and decode (base); prefix reconstruction is byte-exact (segments_reconstruct_ok, prefix asserts). Exact greedy replay not achievable without batch-invariant kernels; irrelevant at T=1.0 and covered by keep/sham arms.",
+ "created": "2026-11-30"
+}

@@ -1,0 +1,188 @@
+{
+ "ref": "dr_tulu_released",
+ "n_ref_judged": 776,
+ "systems": {
+  "dpo_pred_T2": {
+   "n_judged": 776,
+   "rubric": {
+    "all": {
+     "ref": 0.7743,
+     "sys": 0.7823,
+     "diff": 0.008,
+     "lo": -0.0012,
+     "hi": 0.0168,
+     "p_boot_le0": 0.0424,
+     "n": 776
+    },
+    "explainer domains (no B&E)": {
+     "ref": 0.7729,
+     "sys": 0.7814,
+     "diff": 0.0086,
+     "lo": -0.0009,
+     "hi": 0.0178,
+     "p_boot_le0": 0.0388,
+     "n": 726
+    },
+    "domain: Business & Economics": {
+     "ref": 0.7956,
+     "sys": 0.7948,
+     "diff": -0.0008,
+     "lo": -0.0321,
+     "hi": 0.029,
+     "p_boot_le0": 0.5152,
+     "n": 50
+    },
+    "domain: Engineering": {
+     "ref": 0.7881,
+     "sys": 0.7929,
+     "diff": 0.0049,
+     "lo": -0.0158,
+     "hi": 0.0253,
+     "p_boot_le0": 0.3158,
+     "n": 108
+    },
+    "domain: Health Sciences & Medicine": {
+     "ref": 0.7706,
+     "sys": 0.7681,
+     "diff": -0.0025,
+     "lo": -0.0214,
+     "hi": 0.0165,
+     "p_boot_le0": 0.5978,
+     "n": 181
+    },
+    "domain: Humanities & Arts": {
+     "ref": 0.7101,
+     "sys": 0.7362,
+     "diff": 0.0261,
+     "lo": 0.0044,
+     "hi": 0.0487,
+     "p_boot_le0": 0.009,
+     "n": 111
+    },
+    "domain: Life & Earth Sciences": {
+     "ref": 0.7795,
+     "sys": 0.7951,
+     "diff": 0.0156,
+     "lo": -0.0067,
+     "hi": 0.0399,
+     "p_boot_le0": 0.0868,
+     "n": 107
+    },
+    "domain: Physical & Theoretical Sciences": {
+     "ref": 0.8297,
+     "sys": 0.8382,
+     "diff": 0.0085,
+     "lo": -0.0124,
+     "hi": 0.0279,
+     "p_boot_le0": 0.1978,
+     "n": 110
+    },
+    "domain: Social Sciences": {
+     "ref": 0.7617,
+     "sys": 0.7676,
+     "diff": 0.0059,
+     "lo": -0.0273,
+     "hi": 0.0395,
+     "p_boot_le0": 0.3698,
+     "n": 109
+    }
+   },
+   "cite_support_rate": {
+    "all": {
+     "ref": 0.6983,
+     "sys": 0.696,
+     "diff": -0.0023,
+     "lo": -0.0187,
+     "hi": 0.0143,
+     "p_boot_le0": 0.6076,
+     "n": 774
+    },
+    "explainer domains (no B&E)": {
+     "ref": 0.7041,
+     "sys": 0.6985,
+     "diff": -0.0056,
+     "lo": -0.0221,
+     "hi": 0.0113,
+     "p_boot_le0": 0.7446,
+     "n": 724
+    }
+   },
+   "grounded_sentence_rate": {
+    "all": {
+     "ref": 0.5386,
+     "sys": 0.535,
+     "diff": -0.0036,
+     "lo": -0.0165,
+     "hi": 0.0092,
+     "p_boot_le0": 0.708,
+     "n": 776
+    },
+    "explainer domains (no B&E)": {
+     "ref": 0.5447,
+     "sys": 0.5373,
+     "diff": -0.0075,
+     "lo": -0.0206,
+     "hi": 0.0056,
+     "p_boot_le0": 0.8752,
+     "n": 726
+    }
+   },
+   "behaviour": {
+    "tool_calls": {
+     "ref": 3.2023,
+     "sys": 3.2719,
+     "diff": 0.0696,
+     "lo": 0.0206,
+     "hi": 0.1186,
+     "p_boot_le0": 0.0026,
+     "n": 776
+    },
+    "s2": {
+     "ref": 2.616,
+     "sys": 2.5966,
+     "diff": -0.0193,
+     "lo": -0.1005,
+     "hi": 0.0593,
+     "p_boot_le0": 0.695,
+     "n": 776
+    },
+    "serper": {
+     "ref": 0.5644,
+     "sys": 0.6585,
+     "diff": 0.0941,
+     "lo": 0.0026,
+     "hi": 0.1843,
+     "p_boot_le0": 0.023,
+     "n": 776
+    },
+    "browse": {
+     "ref": 0.0219,
+     "sys": 0.0168,
+     "diff": -0.0052,
+     "lo": -0.0219,
+     "hi": 0.0116,
+     "p_boot_le0": 0.749,
+     "n": 776
+    },
+    "words": {
+     "ref": 2026.9704,
+     "sys": 2001.9253,
+     "diff": -25.0451,
+     "lo": -64.6152,
+     "hi": 12.3361,
+     "p_boot_le0": 0.9036,
+     "n": 776
+    },
+    "citations": {
+     "ref": 10.3724,
+     "sys": 10.674,
+     "diff": 0.3015,
+     "lo": -0.0309,
+     "hi": 0.6237,
+     "p_boot_le0": 0.0374,
+     "n": 776
+    }
+   }
+  }
+ }
+}

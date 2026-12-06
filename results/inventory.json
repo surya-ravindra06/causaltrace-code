@@ -1,0 +1,244 @@
+{
+ "phase1": {
+  "runs": {
+   "n_query_dirs": 300,
+   "final_status": {
+    "ok": 18590
+   },
+   "n_runs": 18590,
+   "n_attempt_files": 19566,
+   "index_points_to_missing_file": 0,
+   "run_prefix_counts": {
+    "t1": 6732,
+    "t3": 5546,
+    "t2": 4892,
+    "t4": 970,
+    "base": 300,
+    "t5": 96,
+    "t6": 54
+   },
+   "n_files": 23412,
+   "gb": 2.651
+  },
+  "scores_rubric": {
+   "ok": 18690
+  },
+  "scores_claims": {
+   "ok": 18683,
+   "parse_failed": 7
+  },
+  "scores_pairs_files": 297,
+  "labels_files": [
+   "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__2026-12-03T080013.parquet",
+   "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard00of12__2026-12-03T073649.parquet",
+   "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard01of12__2026-12-03T074647.parquet",
+   "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard02of12__2026-12-03T072754.parquet",
+   "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard03of12__2026-12-03T075116.parquet",
+   "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard04of12__2026-12-03T073703.parquet",
+   "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard05of12__2026-12-03T074732.parquet",
+   "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard06of12__2026-12-03T073825.parquet",
+   "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard07of12__2026-12-03T074407.parquet",
+   "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard08of12__2026-12-03T073716.parquet",
+   "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard08of12__2026-12-03T075028.parquet",
+   "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard09of12__2026-12-03T074139.parquet",
+   "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard10of12__2026-12-03T074734.parquet",
+   "sites__all__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__shard11of12__2026-12-03T073250.parquet",
+   "sites__pilot__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1__2026-11-30T214343.parquet",
+   "sites__pilot__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k6__2026-12-02T160450.parquet",
+   "sites__pilot__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_k8__2026-12-01T230954.parquet",
+   "sites__pilot__rubric_v1_gemini38flash__claims_v1_gemini38flash__pairs_v1_nojudge__2026-11-30T072256.parquet"
+  ],
+  "tool_cache_files": 55594
+ },
+ "phase2": {
+  "eval/dpo_pred_T2": {
+   "n_query_dirs": 776,
+   "final_status": {
+    "ok": 776
+   },
+   "n_runs": 776,
+   "n_attempt_files": 796,
+   "index_points_to_missing_file": 0,
+   "run_prefix_counts": {
+    "base": 776
+   },
+   "n_files": 1572,
+   "gb": 0.208,
+   "rubric_judged": {
+    "ok": 776
+   },
+   "grounding_lines": 776
+  },
+  "eval/dpo_random": {
+   "n_query_dirs": 776,
+   "final_status": {
+    "ok": 776
+   },
+   "n_runs": 776,
+   "n_attempt_files": 806,
+   "index_points_to_missing_file": 0,
+   "run_prefix_counts": {
+    "base": 776
+   },
+   "n_files": 1582,
+   "gb": 0.209,
+   "rubric_judged": {
+    "ok": 776
+   },
+   "grounding_lines": 776
+  },
+  "eval/dpo_similarity": {
+   "n_query_dirs": 776,
+   "final_status": {
+    "ok": 776
+   },
+   "n_runs": 776,
+   "n_attempt_files": 791,
+   "index_points_to_missing_file": 0,
+   "run_prefix_counts": {
+    "base": 776
+   },
+   "n_files": 1567,
+   "gb": 0.211,
+   "rubric_judged": {
+    "ok": 776
+   },
+   "grounding_lines": 776
+  },
+  "eval/dr_tulu_released": {
+   "n_query_dirs": 776,
+   "final_status": {
+    "ok": 776
+   },
+   "n_runs": 776,
+   "n_attempt_files": 811,
+   "index_points_to_missing_file": 0,
+   "run_prefix_counts": {
+    "base": 776
+   },
+   "n_files": 1587,
+   "gb": 0.211,
+   "rubric_judged": {
+    "ok": 776
+   },
+   "grounding_lines": 776
+  },
+  "dpo_states": {
+   "n_query_dirs": 988,
+   "final_status": {
+    "ok": 988
+   },
+   "n_runs": 988,
+   "n_attempt_files": 1032,
+   "index_points_to_missing_file": 0,
+   "run_prefix_counts": {
+    "base": 988
+   },
+   "n_files": 2020,
+   "gb": 0.272
+  },
+  "oracle": {
+   "n_query_dirs": 188,
+   "final_status": {
+    "ok": 1385,
+    "failed": 29
+   },
+   "n_runs": 1414,
+   "n_attempt_files": 1720,
+   "index_points_to_missing_file": 0,
+   "run_prefix_counts": {
+    "or": 1414
+   },
+   "n_files": 2615,
+   "gb": 0.221,
+   "rubric_judged": {
+    "ok": 1385
+   }
+  },
+  "dpo_candidate_files": 2500,
+  "dpo_score_files": 2500,
+  "dpo_models": {
+   "smoke_T2": [
+    "config.json",
+    "lora",
+    "merged",
+    "train_log.jsonl"
+   ],
+   "smoke_resume": [
+    "ckpt",
+    "config.json",
+    "lora",
+    "ref_logps.json",
+    "train_log.jsonl"
+   ],
+   "similarity": [
+    "ckpt",
+    "config.json",
+    "lora",
+    "merged",
+    "ref_logps.json",
+    "train_log.jsonl"
+   ],
+   "similarity__killed_step69": [
+    "config.json",
+    "train_log.jsonl"
+   ],
+   "pred_T2": [
+    "config.json",
+    "lora",
+    "merged",
+    "train_log.jsonl"
+   ],
+   "random": [
+    "config.json",
+    "lora",
+    "merged",
+    "train_log.jsonl"
+   ]
+  },
+  "explainer_runs": {
+   "Qwen3-4B-Base__fold_0": [
+    "config.json",
+    "preds.jsonl",
+    "train_log.jsonl"
+   ],
+   "Qwen3-4B-Base__split_test": [
+    "config.json",
+    "preds.jsonl",
+    "train_log.jsonl"
+   ],
+   "Qwen3-4B-Base__fold_4": [
+    "config.json",
+    "preds.jsonl",
+    "train_log.jsonl"
+   ],
+   "Qwen3-4B-Base__fold_3": [
+    "config.json",
+    "preds.jsonl",
+    "train_log.jsonl"
+   ],
+   "debug_1p7b": [
+    "config.json",
+    "preds.jsonl",
+    "train_log.jsonl"
+   ],
+   "Qwen3-4B-Base__fold_1": [
+    "config.json",
+    "preds.jsonl",
+    "train_log.jsonl"
+   ],
+   "Qwen3-4B-Base__none": [
+    "config.json",
+    "model",
+    "train_log.jsonl"
+   ],
+   "Qwen3-4B-Base__fold_2": [
+    "config.json",
+    "preds.jsonl",
+    "train_log.jsonl"
+   ]
+  }
+ },
+ "manifests": 67,
+ "code_snapshots": 19
+}
