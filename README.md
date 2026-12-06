@@ -368,6 +368,6 @@ are never accepted. Full checklist: [`docs/EXPERIMENTS.md` §9](docs/EXPERIMENTS
 
 We build on [DR Tulu](https://github.com/rlresearch/dr-tulu) (agent, tools and model) and
 [ResearchQA](https://huggingface.co/datasets/realliyifei/ResearchQA) (questions, rubrics and the coverage judge).
-Experiments ran on CMU's Babel cluster. Code and experiments were developed with Claude Code as a coding agent.
+Experiments ran on CMU's Babel cluster.
 
 Code is released under the [MIT License](LICENSE). Project page: <https://surya-ravindra06.github.io/causaltrace/>.
