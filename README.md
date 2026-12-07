@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://surya-ravindra06.github.io/causaltrace/"><img alt="Project page" src="https://img.shields.io/badge/project-page-2563eb"></a>
-  <a href="docs/talk/CausalTrace_talk_slides.pdf"><img alt="Talk slides" src="https://img.shields.io/badge/talk-slides-0f9d7a"></a>
+  <a href="docs/talk/CausalTrace_final_talk.pdf"><img alt="Talk slides" src="https://img.shields.io/badge/talk-slides-0f9d7a"></a>
   <a href="docs/EXPERIMENTS.md"><img alt="Experiment record" src="https://img.shields.io/badge/docs-experiment%20record-64748b"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-lightgrey"></a>
   <img alt="Python 3.10" src="https://img.shields.io/badge/python-3.10-blue">
